@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Profile — Dor by Sanjana</title>
+  <meta name="description" content="Manage your delivery details, saved crochet wishlist, and order history at Dor by Sanjana." />
+  <link rel="icon" type="image/jpeg" href="dor-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="profile">
+  <div id="site-header-host"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-kicker">Your Account • Saved Locally</span>
+        <h1>Customer Profile</h1>
+        <p>Save your Pan-India delivery details once so your WhatsApp or Instagram DM bag checkout fills them in automatically — no login fee or password required.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="two-col-panel">
+          <!-- Delivery Details Form -->
+          <div class="surface-card">
+            <h2 style="font-family:var(--font-serif);font-size:1.75rem;margin:0 0 6px;">Delivery &amp; Yarn Preferences</h2>
+            <p style="margin:0 0 20px;font-size:0.88rem;color:var(--ink-muted);">Stored privately in your browser for quick repeat orders.</p>
+
+            <form id="profile-form" class="form-grid">
+              <div class="form-group">
+                <label for="prof-name">Full Name</label>
+                <input id="prof-name" name="name" class="form-control" type="text" placeholder="e.g., Ananya Das" required />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="prof-phone">WhatsApp / Phone</label>
+                  <input id="prof-phone" name="phone" class="form-control" type="tel" placeholder="+91 98..." />
+                </div>
+                <div class="form-group">
+                  <label for="prof-email">Email (Optional)</label>
+                  <input id="prof-email" name="email" class="form-control" type="email" placeholder="you@example.com" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="prof-city">City &amp; State</label>
+                  <input id="prof-city" name="city" class="form-control" type="text" placeholder="e.g., Guwahati, Assam" />
+                </div>
+                <div class="form-group">
+                  <label for="prof-pincode">PIN Code</label>
+                  <input id="prof-pincode" name="pincode" class="form-control" type="text" placeholder="788001" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="prof-address">Full Shipping Address</label>
+                <textarea id="prof-address" name="address" class="form-control" placeholder="House / Flat no., Street, Landmark..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="prof-colors">Favourite Yarn Colours / Style Notes</label>
+                <input id="prof-colors" name="preferredColors" class="form-control" type="text" placeholder="e.g., Dusty Mauve, Cream &amp; Sage" />
+              </div>
+
+              <button type="submit" class="btn btn-primary">Save Customer Profile</button>
+            </form>
+          </div>
+
+          <!-- Wishlist & Recent Orders -->
+          <div style="display:grid;gap:24px;">
+            <div class="surface-card">
+              <h2 style="font-family:var(--font-serif);font-size:1.6rem;margin:0 0 14px;">Saved Wishlist ♥</h2>
+              <div id="profile-wishlist-host"></div>
+            </div>
+
+            <div class="surface-card">
+              <h2 style="font-family:var(--font-serif);font-size:1.6rem;margin:0 0 14px;">Recent Orders &amp; Bag Requests</h2>
+              <div id="profile-orders-host"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
